@@ -22,6 +22,16 @@ Total: **2,300** lines of code across **23** files in the top 5 languages.
 | ReStructuredText | 149 | 0 | 78 | 1 |
 | Toml | 56 | 0 | 9 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 5/16 approved changesets -- score normalized to 3
+
 ## Source
 
 - **Upstream**: <https://github.com/laixintao/pingtop>
@@ -30,7 +40,7 @@ Total: **2,300** lines of code across **23** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 541 · **Forks**: 38 · **Open issues**: 22 · **Contributors**: 8
+- **Stars**: 540 · **Forks**: 38 · **Open issues**: 22 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -40,12 +50,12 @@ Total: **2,300** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 2 | 0 | 0 | 0 | 7 |
-| 360d | 2025-12-16 | 0 | 14 | 0 | 0 | 0 | 45 |
-| last720d | 2024-12-21 | 0 | 15 | 0 | 0 | 0 | 62 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 0 | 2 | 0 | 0 | 0 | 7 |
+| 360d | 2025-12-17 | 0 | 14 | 0 | 0 | 0 | 45 |
+| last720d | 2024-12-22 | 0 | 15 | 0 | 0 | 0 | 62 |
 
 ## Improve this data
 
@@ -56,4 +66,4 @@ Install metadata for pingtop lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:54:55Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:39Z._
